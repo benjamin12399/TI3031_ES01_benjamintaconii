@@ -1,0 +1,95 @@
+body * {
+    border: 0.4px solid black;
+}
+
+body{
+    height: 200vh;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 0.1fr 1fr 1fr 0.5fr 1fr 1fr;
+    font-family: Helvetica;
+}
+
+img {
+    width: 80%;
+}
+
+header{
+    background-color: #2C1810;
+    color: #E8A87C;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-column: 1/3;
+}
+
+h1 {
+grid-column: 1/2;
+align-content: center;
+}
+
+#navbar{
+grid-column: 2/4;
+display: flex;
+justify-content: center;
+}
+
+#imagen {
+    background-color: #FDF6EC;
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    width: 20%;
+    border-radius: 15px;
+    margin: 10px;
+}
+
+#about {
+    background-color: #C0392B;
+    grid-column: 1/3;
+    color: #E8A87C;
+}
+
+#servicios {
+    grid-column: 1/3;
+}
+
+footer {
+    grid-column: 1/3;
+}
+#about{
+    display: flex;
+    justify-content: center;
+}
+footer {
+background-color: #C0392B;
+display: flex;
+justify-content: center;
+color: #E8A87C;
+}
+#servicios{
+background-color: #F5F0E8;
+display: flex;
+justify-content: center;
+color: #E8A87C;
+}
+#serv1{
+    background-color: #F5F0E8;
+    display: flex;
+    justify-content: center;
+   color: #E8A87C;
+}
+#serv2{
+background-color: #F5F0E8;
+display: flex;
+justify-content: center;
+color: #E8A87C;
+}
+#Nombre{
+    background-color: #FDF6EC;
+    display: flex;
+    justify-content: center;
+    color: #E8A87C
+}
